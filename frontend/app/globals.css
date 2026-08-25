@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 250 250 250;
+  --surface: 255 255 255;
+  --border: 228 228 231;
+  --text-primary: 24 24 27;
+  --text-secondary: 113 113 122;
+  --accent: 59 130 246;
+}
+
+.dark {
+  --bg: 9 9 11;
+  --surface: 24 24 27;
+  --border: 39 39 42;
+  --text-primary: 244 244 245;
+  --text-secondary: 161 161 170;
+  --accent: 96 165 250;
+}
+
+body {
+  @apply bg-zinc-50 text-zinc-900 antialiased;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.dark body {
+  @apply bg-zinc-950 text-zinc-100;
+}
+
+@keyframes message-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.message-enter {
+  animation: message-in 180ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .message-enter {
+    animation: none;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

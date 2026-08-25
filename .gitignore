@@ -1,0 +1,45 @@
+# ===== Secrets & environment =====
+.env
+.env.*
+!.env.example
+*.pem
+*credentials*
+run/fresh-cookies.txt
+
+# ===== Internal docs (everything except README) =====
+/*.md
+!README.md
+
+# ===== Local run artifacts =====
+run/
+
+# ===== Node / Next.js =====
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+
+# ===== Python / backend =====
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+backend/*.db
+backend/*.db-journal
+
+# ===== Logs & temp =====
+*.log
+logs/
+tmp/
+_temp/
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,17 @@
+{
+  "name": "Huddle",
+  "short_name": "Huddle",
+  "description": "Spin up a workspace in under 2 minutes — chat, tasks, files in one place.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
